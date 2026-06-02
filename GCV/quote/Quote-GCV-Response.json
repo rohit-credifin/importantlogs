@@ -2,25 +2,25 @@
     "premiumdetails": {
         "ncbamt": "null",
         "addloadprem": "0",
-        "totalodpremium": "662",
-        "totalactpremium": "4818",
+        "totalodpremium": "1320",
+        "totalactpremium": "3470",
         "totalnetpremium": "0",
-        "totalpremium": "5480",
-        "netpremium": "5480",
-        "finalpremium": "6466",
+        "totalpremium": "4790",
+        "netpremium": "4790",
+        "finalpremium": "5245",
         "spdisc": "0",
-        "servicetax": "986",
+        "servicetax": "455",
         "stampduty": "0",
-        "collpremium": "6466",
+        "collpremium": "5245",
         "imtout": "21, 7,",
-        "totaliev": "131250"
+        "totaliev": "115000"
     },
     "premiumsummerylist": [
         {
             "paramdesc": "Basic Own Damage",
             "paramref": "OD",
             "paramtype": "1",
-            "od": "1653.75",
+            "od": "1886",
             "act": "0",
             "net": "0"
         },
@@ -29,7 +29,7 @@
             "paramref": "ACT",
             "paramtype": "1",
             "od": "0",
-            "act": "4487",
+            "act": "3139",
             "net": "0"
         },
         {
@@ -44,12 +44,12 @@
             "paramdesc": "Commercial Discount",
             "paramref": "COMMDISC",
             "paramtype": "1",
-            "od": "-992",
+            "od": "-566",
             "act": "0",
             "net": "0"
         }
     ],
     "errorlist": [],
     "errorcode": 0,
-    "transactionid": "1431622362"
+    "transactionid": "1431623168"
 }
