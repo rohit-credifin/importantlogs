@@ -1,0 +1,55 @@
+{
+    "premiumdetails": {
+        "ncbamt": "null",
+        "addloadprem": "0",
+        "totalodpremium": "662",
+        "totalactpremium": "4818",
+        "totalnetpremium": "0",
+        "totalpremium": "5480",
+        "netpremium": "5480",
+        "finalpremium": "6466",
+        "spdisc": "0",
+        "servicetax": "986",
+        "stampduty": "0",
+        "collpremium": "6466",
+        "imtout": "21, 7,",
+        "totaliev": "131250"
+    },
+    "premiumsummerylist": [
+        {
+            "paramdesc": "Basic Own Damage",
+            "paramref": "OD",
+            "paramtype": "1",
+            "od": "1653.75",
+            "act": "0",
+            "net": "0"
+        },
+        {
+            "paramdesc": "Basic Third Party Liability",
+            "paramref": "ACT",
+            "paramtype": "1",
+            "od": "0",
+            "act": "4487",
+            "net": "0"
+        },
+        {
+            "paramdesc": "PA Cover For Owner-Driver",
+            "paramref": "PA_DFT",
+            "paramtype": "1",
+            "od": "0",
+            "act": "331",
+            "net": "0"
+        },
+        {
+            "paramdesc": "Commercial Discount",
+            "paramref": "COMMDISC",
+            "paramtype": "1",
+            "od": "-992",
+            "act": "0",
+            "net": "0"
+        }
+    ],
+    "errorlist": [],
+    "errorcode": 0,
+    "transactionid": "1431622362"
+}
