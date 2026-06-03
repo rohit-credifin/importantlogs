@@ -1,6 +1,6 @@
 {
   "userid": "webservice@distinctinsurance.com",
-  "password": "newpas12",
+  "password": "*****",
   "transactionid": "1431623158",
   "rcptlist": [
     {}
@@ -25,7 +25,7 @@
     "poladdline3": "Ludhiana",
     "poladdline5": "Punjab",
     "polpincode": "225409",
-    "password": "newpas12",
+    "password": "*****",
     "cptype": "P",
     "profession": "",
     "dateofbirth": "01-JAN-1988",
